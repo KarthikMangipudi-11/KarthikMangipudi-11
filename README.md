@@ -10,14 +10,14 @@ I build complete web applications with React/TypeScript frontends, Node.js/Expre
 - **Languages:** Python, Java, JavaScript, TypeScript, C++, SQL
 - **Frontend:** React.js, Vite, Tailwind CSS, shadcn/ui, HTML, CSS
 - **Backend:** Node.js, Express.js, FastAPI, Flask, REST APIs, JWT Authentication
-- **AI/ML & GenAI:** Machine Learning, TensorFlow, PyTorch, Scikit-learn, Hugging Face Transformers, LangChain, LangGraph, RAG Pipelines, ChromaDB, Google Gemini, Whisper
+- **AI/ML & GenAI:** Machine Learning, TensorFlow, PyTorch, Scikit-learn, Hugging Face Transformers, LangChain, LangGraph, RAG Pipelines, ChromaDB, Groq (GPT-OSS), Whisper
 - **Databases:** PostgreSQL, MongoDB, MySQL, ChromaDB (Vector Database)
 - **Tools:** Git, GitHub, Docker, VS Code
 
 ## Featured Projects
 
 ### FinVerse — AI-Powered Personal Finance Platform
-Personal finance web app with budgets, transactions, categories and a dashboard, JWT authentication, a Google Gemini + LangGraph multi-agent assistant, and a RAG pipeline (ChromaDB + sentence-transformer embeddings) for upload-and-query over financial documents.
+Personal finance web app with budgets, transactions, categories and a dashboard, JWT authentication, a Groq (GPT-OSS) + LangGraph multi-agent assistant, and a RAG pipeline (ChromaDB + sentence-transformer embeddings) for upload-and-query over financial documents.
 
 ### AI Video Content Analysis & SEO Keyword Generator
 React/TypeScript + Express/MongoDB app with a Python AI pipeline for Whisper speech-to-text transcription, YAKE keyword extraction, and T5-based SEO suggestions, plus YouTube Data API statistics and WhatsApp view alerts.
