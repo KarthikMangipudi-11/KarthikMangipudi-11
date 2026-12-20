@@ -25,6 +25,8 @@ React/TypeScript + Express/MongoDB app with a Python AI pipeline for Whisper spe
 ### AI-Based Signature Verification System
 MERN application connected to a Python/TensorFlow machine-learning model for real-time verification of genuine and forged signatures, with validation for invalid and edge-case inputs.
 
+- **Cogni-Vizion (NeuroScan AI)** — AI-assisted Alzheimer's stage classification from brain MRI using VGG16 + Attention + LSTM (TensorFlow) with Grad-CAM explainability; React/TypeScript frontend, Flask API, and DICOM/NIfTI upload support.
+
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/karthikmangipudi/
