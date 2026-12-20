@@ -15,12 +15,17 @@ I build complete web applications with React/TypeScript frontends, Node.js/Expre
 
 ## Featured Projects
 
+### FinVerse — AI-Powered Personal Finance Platform
+Personal finance web app with budgets, transactions, categories and a dashboard, JWT authentication, a Groq (GPT-OSS) + LangGraph multi-agent assistant, and a RAG pipeline (ChromaDB + sentence-transformer embeddings) for upload-and-query over financial documents.
+
+### AI Video Content Analysis & SEO Keyword Generator
+React/TypeScript + Express/MongoDB app with a Python AI pipeline for Whisper speech-to-text transcription, YAKE keyword extraction, and T5-based SEO suggestions, plus YouTube Data API statistics and WhatsApp view alerts.
+
+### AI-Based Signature Verification System
+MERN application connected to a Python/TensorFlow machine-learning model for real-time verification of genuine and forged signatures, with validation for invalid and edge-case inputs.
+
 ### Cogni-Vizion (NeuroScan AI)
 AI-assisted Alzheimer's stage classification from brain MRI using VGG16 + Attention + LSTM (TensorFlow) with Grad-CAM explainability; React/TypeScript frontend, Flask API, and DICOM/NIfTI upload support.
-
-- **FinVerse — AI-Powered Personal Finance Platform** — Personal finance web app with budgets, transactions, categories and a dashboard, JWT authentication, a Groq (GPT-OSS) + LangGraph multi-agent assistant, and a RAG pipeline (ChromaDB + sentence-transformer embeddings) for upload-and-query over financial documents.
-- **AI Video Content Analysis & SEO Keyword Generator** — React/TypeScript + Express/MongoDB app with a Python AI pipeline for Whisper speech-to-text transcription, YAKE keyword extraction, and T5-based SEO suggestions, plus YouTube Data API statistics and WhatsApp view alerts.
-- **AI-Based Signature Verification System** — MERN application connected to a Python/TensorFlow machine-learning model for real-time verification of genuine and forged signatures, with validation for invalid and edge-case inputs.
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/karthikmangipudi/
